@@ -11,6 +11,7 @@
 </p>
 
 <p align="center" style="text-align: center;">
+	<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3856909936"><img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact-minimal/available/steam_vector.svg" alt="Available on the Steam Workshop"></a>
 	<a href="https://github.com/aspctt/quartermaster-ce-compatibility"><img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact-minimal/available/github_vector.svg" alt="Available on GitHub"></a>
 </p>
 
@@ -56,7 +57,7 @@ On RimWorld 1.6 you get an older build that stays as it is and gets no support. 
 
 ## Installation
 
-Download the release zip from GitHub and place the `quartermaster-ce-compatibility` folder in it inside your RimWorld `Mods` folder (e.g. `.../steamapps/common/RimWorld/Mods/quartermaster-ce-compatibility`), then enable it in the in-game mod list below its dependencies.
+Subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856909936), or download the release zip from GitHub and place the `quartermaster-ce-compatibility` folder in it inside your RimWorld `Mods` folder (e.g. `.../steamapps/common/RimWorld/Mods/quartermaster-ce-compatibility`), then enable it in the in-game mod list below its dependencies.
 
 **REMOVE ANY OLD VERSIONS BEFORE INSTALLING.**
 
