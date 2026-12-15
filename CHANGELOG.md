@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [1.0.0] - 2026-12-15
+## [1.0.0] - 2026-12-16
 
 First release, for RimWorld 1.7. The build for 1.6 is an older one that stays as it is.
 
