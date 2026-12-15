@@ -27,7 +27,7 @@ This patch makes Quartermaster score gear with Combat Extended's numbers and sho
 ## What it changes
 
 * **Armor** is scored as the share of a typical enemy's attack it stops, sharp and blunt each against their own value. The armor cap per body part is in mm RHA and starts at 20.
-* **Recommended sets** stay within a bulk budget, so pawns have room left for a weapon and ammo. What a piece lets its wearer carry is taken off its bulk, otherwise no power armor would ever fit. Shields are only added if you pin them, since they rule out two-handed weapons.
+* **Recommended sets** stay within a bulk budget, so pawns have room left for a weapon and ammo. What a piece lets its wearer carry is taken off its bulk, otherwise no power armor would ever fit. No piece counts for less than nothing, so the room a heavy bandolier adds stays free for ammo. Shields are only added if you pin them, since they rule out two-handed weapons.
 * **Guns** get the damage and penetration of the first ammo type they take. Their DPS includes reloading and the time to take aim, and their accuracy is the hit chance Combat Extended gives a shooter with a Shooting skill of 10 against a standing human.
 * **Melee weapons** get their real penetration, and their material counts. Under Combat Extended, Quartermaster sees the same damage for every material and picks the one that lasts longest.
 * **Grenades, javelins and rocket launchers** are listed under their own headings. Without the patch, every grenade is a launcher and the firefoam grenade does 999,999 damage. Binoculars, which only mark targets for artillery, are left out.
@@ -35,7 +35,7 @@ This patch makes Quartermaster score gear with Combat Extended's numbers and sho
 
 ## Settings
 
-The bulk budget is 10 by default, which is half of what a human can carry. A Combat Extended rifle takes about another 10, so lower the budget if your shooters should carry plenty of ammo. You can also turn it off, and Quartermaster then fills every slot it can.
+The bulk budget is 7 by default, out of the 20 a human can carry. An assault rifle takes about 10 in Combat Extended, which leaves room for some 150 rounds. Lower the budget if your shooters should carry more, or raise it for plate armor (10) or a hyperweave parka (8). You can also turn it off, and Quartermaster then fills every slot it can.
 
 The other two sliders are the enemy that gear is scored against, by default 15 mm RHA and 34 MPa. Recon armor stops about that much, a charge rifle gets through as much sharp armor and an assault rifle hits with as much blunt force. Lower them if your raids still come with bows.
 

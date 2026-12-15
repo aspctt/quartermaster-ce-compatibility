@@ -39,7 +39,7 @@ public sealed class BulkAllowance
 	{
 		if (!costByPiece.TryGetValue(piece, out float cost))
 		{
-			cost = ApparelBulk.Cost(piece);
+			cost = ApparelBulk.BudgetCost(piece);
 			costByPiece[piece] = cost;
 		}
 		return cost;
@@ -71,7 +71,8 @@ public sealed class BulkAllowance
 	public static bool IsRoomFor(ArmorRecommendation piece) => current == null || current.HasRoomFor(piece);
 	
 	/// <summary>
-	/// Takes a chosen piece off what is left. One that lets its wearer carry more adds to it.
+	/// Takes a chosen piece off what is left. No piece adds to it, so a piece turned down for
+	/// lack of room would still be turned down later.
 	/// </summary>
 	public static void Spend(ArmorRecommendation piece)
 	{

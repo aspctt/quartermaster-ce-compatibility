@@ -13,10 +13,13 @@ public class CompatSettings : ModSettings
 	//// Constants
 	
 	/// <summary>
-	/// Half of a baseline human's 20 bulk, which the weapon in their hands and their inventory
-	/// share. A rifle takes about another 10 in Combat Extended, which leaves little for ammo.
+	/// Out of a baseline human's 20 bulk, which the weapon in their hands and their inventory
+	/// share. A rifle takes about another 10 in Combat Extended, which leaves 3 for ammo, some
+	/// 150 rounds of 5.56. At 10 there was no room for any, and at 5 marine armor with its
+	/// helmet no longer fit. Plate armor (10) and a hyperweave parka (8) need more, which the
+	/// setting's tooltip says.
 	/// </summary>
-	public const float DEFAULT_WORN_BULK_BUDGET = 10f;
+	public const float DEFAULT_WORN_BULK_BUDGET = 7f;
 	
 	// The enemy gear is scored against, as one value for what their attacks get through and for
 	// what their armor stops. Armor-piercing rifle rounds and charge rifles get through about

@@ -58,8 +58,10 @@ public static class Patch_BestArmor_DrawBodyDiagram
 		}
 		
 		// Work out the line
-		float total = ApparelBulk.Cost(set);
+		// With a limit, the share of the budget the set takes. Without one, how much less the
+		// pawn can carry, which a heavy bandolier can make negative.
 		bool isLimited = CompatMod.Settings is { isBulkLimited: true };
+		float total = isLimited ? ApparelBulk.BudgetCost(set) : ApparelBulk.Cost(set);
 		float budget = CompatMod.Settings?.wornBulkBudget ?? CompatSettings.DEFAULT_WORN_BULK_BUDGET;
 		string text = isLimited
 			? "QuartermasterCE_SetBulkOfBudget".Translate(total.ToString("F1"), budget.ToString("F1"))

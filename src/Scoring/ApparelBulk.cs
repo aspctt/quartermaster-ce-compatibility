@@ -3,6 +3,7 @@
 
 //// Dependencies
 
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using CombatExtended;
@@ -40,11 +41,26 @@ public static class ApparelBulk
 	public static float Added(ArmorRecommendation piece) => piece.ArmorDef.equippedStatOffsets.GetStatOffsetFromList(CE_StatDefOf.CarryBulk);
 	
 	/// <summary>
-	/// What a piece leaves less of for everything else, the way CE works out whether it can be
-	/// put on at all. Power armor is the bulkiest there is, but carries most of that itself,
-	/// and a backpack gives more than it takes.
+	/// How much less a pawn can carry while wearing a piece: its worn bulk less what it lets its
+	/// wearer carry, the way CE works out whether it can be put on at all. Power armor is the
+	/// bulkiest there is, but carries most of that itself, and a heavy bandolier or cataphract
+	/// armor gives more than it takes.
 	/// </summary>
 	public static float Cost(ArmorRecommendation piece) => Worn(piece) - Added(piece);
 	
 	public static float Cost(IEnumerable<ArmorRecommendation> set) => set.Sum(Cost);
+	
+	/// <summary>
+	/// What a piece takes out of the bulk budget: its cost, but never less than nothing. The
+	/// room a heavy bandolier adds is kept for ammo rather than spent on more clothes.
+	///
+	/// Counted below zero, it also depended on when a preset reached the piece. The builder
+	/// behind presets goes through the candidates in a fixed order, once for bonuses and once
+	/// for armor, and in neither pass does it go back to a piece it turned down for lack of room
+	/// once a bandolier makes some. A cold set came out with neither a parka nor an armor vest,
+	/// and 9 bulk to spare.
+	/// </summary>
+	public static float BudgetCost(ArmorRecommendation piece) => Math.Max(0f, Cost(piece));
+	
+	public static float BudgetCost(IEnumerable<ArmorRecommendation> set) => set.Sum(BudgetCost);
 }
