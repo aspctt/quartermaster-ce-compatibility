@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Quartermaster-CE Compatibility Patch</name>
+	<author>aspctt</author>
+	<modVersion>1.0.0</modVersion>
+	<packageId>aspctt.quartermastercecompatibility</packageId>
+	<url>https://github.com/aspctt/quartermaster-ce-compatibility</url>
+	<supportedVersions>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<description>Makes Quartermaster score gear with Combat Extended's numbers instead of vanilla's.
+
+Combat Extended measures armor in mm RHA and MPa, takes a gun's damage from its ammo and leaves the vanilla accuracy stats empty. Quartermaster reads all of those the vanilla way, so a flak vest counts as 800% armor and every gun always hits. With this patch, armor, penetration, damage and hit chances come from Combat Extended, the tables show its units and recommended sets leave room for ammo.
+
+How much bulk a set may take up and which enemy gear is scored against are in the mod settings.
+
+Made for RimWorld 1.7. An older build is included for 1.6 and gets no support.</description>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		</li>
+		<li>
+			<packageId>slim.quartermaster</packageId>
+			<displayName>Quartermaster</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/3737474260</steamWorkshopUrl>
+		</li>
+		<li>
+			<packageId>CETeam.CombatExtended</packageId>
+			<displayName>Combat Extended</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2890901044</steamWorkshopUrl>
+			<downloadUrl>https://github.com/CombatExtended-Continued/CombatExtended/releases/latest</downloadUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>brrainz.harmony</li>
+		<li>Ludeon.RimWorld</li>
+		<li>CETeam.CombatExtended</li>
+		<li>slim.quartermaster</li>
+	</loadAfter>
+</ModMetaData>

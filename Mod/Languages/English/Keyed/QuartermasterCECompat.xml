@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	
+	<!-- Mod settings. {0} = the slider's value -->
+	<QuartermasterCE_LimitBulk>Limit the bulk of recommended sets</QuartermasterCE_LimitBulk>
+	<QuartermasterCE_LimitBulkTip>When on, a recommended set takes up no more of a pawn's bulk than the budget below. When off, Quartermaster fills every slot it can, which leaves no room for ammo and costs melee hit chance, dodging and work speed.\n\nPinned items always go in, and their bulk counts.</QuartermasterCE_LimitBulkTip>
+	<QuartermasterCE_BulkBudget>Bulk budget: {0}</QuartermasterCE_BulkBudget>
+	<QuartermasterCE_BulkBudgetTip>A human can carry 20 bulk, shared between what they wear and what is in their inventory. The default of 10 spends half of it on armor and leaves the rest for a weapon, ammo and other gear.\n\nWhat a piece lets its wearer carry is taken off its worn bulk, so power armor fits well within the default.</QuartermasterCE_BulkBudgetTip>
+	<QuartermasterCE_ReferenceSharp>Enemy sharp penetration and armor: {0} mm RHA</QuartermasterCE_ReferenceSharp>
+	<QuartermasterCE_ReferenceSharpTip>The enemy that gear is scored against. Sharp armor counts as the share of this it stops, and weapons as the share of it they get through. The default of 15 is about an armor-piercing rifle round or a charge rifle against recon armor. Lower it against bows and blades.</QuartermasterCE_ReferenceSharpTip>
+	<QuartermasterCE_ReferenceBlunt>Enemy blunt penetration and armor: {0} MPa</QuartermasterCE_ReferenceBlunt>
+	<QuartermasterCE_ReferenceBluntTip>The same for blunt. The default of 34 is about what a rifle round hits with and what recon armor stops.</QuartermasterCE_ReferenceBluntTip>
+	
+	<!-- Armor cap box -->
+	<QuartermasterCE_MaxArmor>Max armor (mm):</QuartermasterCE_MaxArmor>
+	<QuartermasterCE_MaxArmorTip>Sharp armor per body region, in mm RHA, that the optimizer treats as 'enough' (default 20). Above this, extra armor on that region scores nothing, so utility items are preferred there. A piece's own blunt armor raises it for that piece, by about 1 mm for every 4 MPa with the default settings.</QuartermasterCE_MaxArmorTip>
+	
+	<!-- Armor table -->
+	<QuartermasterCE_ColumnSharp>SHARP mm</QuartermasterCE_ColumnSharp>
+	<QuartermasterCE_ColumnBlunt>BLUNT MPa</QuartermasterCE_ColumnBlunt>
+	<QuartermasterCE_PieceBulk>Worn bulk: {0}</QuartermasterCE_PieceBulk>
+	<QuartermasterCE_PieceCarries>Lets its wearer carry {0} more bulk</QuartermasterCE_PieceCarries>
+	
+	<!-- Body diagram. {0} = bulk the set takes up, {1} = the budget -->
+	<QuartermasterCE_SetBulk>BULK  {0}</QuartermasterCE_SetBulk>
+	<QuartermasterCE_SetBulkOfBudget>BULK  {0} / {1}</QuartermasterCE_SetBulkOfBudget>
+	<QuartermasterCE_SetBulkLimitedTip>How much less bulk a pawn can carry in this set, and the budget for it, which is in the settings of the Quartermaster-CE Compatibility mod. It is the worn bulk of every piece, less what the piece lets its wearer carry.\n\nPinned items can take a set over its budget.</QuartermasterCE_SetBulkLimitedTip>
+	<QuartermasterCE_SetBulkUnlimitedTip>How much less bulk a pawn can carry in this set: the worn bulk of every piece, less what the piece lets its wearer carry. It is not limited, which you can change in the settings of the Quartermaster-CE Compatibility mod.</QuartermasterCE_SetBulkUnlimitedTip>
+	<!-- {0} = armor cap -->
+	<QuartermasterCE_AtCap>(at cap: {0} mm RHA)</QuartermasterCE_AtCap>
+	<!-- {0} = body part, {1} = sharp, {2} = blunt, {3} = heat -->
+	<QuartermasterCE_BodyPartArmorTip>{0}\nSharp: {1} mm RHA\nBlunt: {2} MPa\nHeat:  {3}</QuartermasterCE_BodyPartArmorTip>
+	
+	<!-- List of hidden items. {0} = sharp armor -->
+	<QuartermasterCE_SharpOfItem>Sharp {0} mm</QuartermasterCE_SharpOfItem>
+	
+	<!-- Weapon table columns -->
+	<QuartermasterCE_WeaponTipScore>Default ranking: DPS x (1 + 0.75 x penetration). Penetration counts as the share it gets through of the enemy armor in the settings of the Quartermaster-CE Compatibility mod: sharp armor if the weapon has any sharp penetration, blunt armor if not. Hit chance is averaged over the selected score ranges; a selected range the weapon can't fire at counts as 0.</QuartermasterCE_WeaponTipScore>
+	<QuartermasterCE_WeaponTipDps>Ranged: damage per second weighted by hit chance over the selected score ranges, with the time to aim and reload included. Melee: average DPS.</QuartermasterCE_WeaponTipDps>
+	<QuartermasterCE_WeaponTipAp>Armor penetration, sharp / blunt: mm RHA against sharp armor and MPa against blunt armor. Ranged: for the first ammo type the weapon takes. Melee: average of its attacks.</QuartermasterCE_WeaponTipAp>
+	<QuartermasterCE_WeaponTipAccT>Hit chance at close range (3 cells) on a standing human, for a shooter with a Shooting skill of 10. Grey value = the weapon can't fire at this distance. Color compares the weapons currently listed: red = worst, green = best.</QuartermasterCE_WeaponTipAccT>
+	<QuartermasterCE_WeaponTipAccS>Hit chance at short range (12 cells) on a standing human, for a shooter with a Shooting skill of 10. Grey value = the weapon can't fire at this distance. Color compares the weapons currently listed: red = worst, green = best.</QuartermasterCE_WeaponTipAccS>
+	<QuartermasterCE_WeaponTipAccM>Hit chance at medium range (25 cells) on a standing human, for a shooter with a Shooting skill of 10. Grey value = the weapon can't fire at this distance. Color compares the weapons currently listed: red = worst, green = best.</QuartermasterCE_WeaponTipAccM>
+	<QuartermasterCE_WeaponTipAccL>Hit chance at long range (40 cells) on a standing human, for a shooter with a Shooting skill of 10. Grey value = the weapon can't fire at this distance. Color compares the weapons currently listed: red = worst, green = best.</QuartermasterCE_WeaponTipAccL>
+	<QuartermasterCE_WeaponTipTime>Seconds per attack cycle: aim + cooldown (ranged), cooldown (melee). Reloads are not in it, but count in the DPS. Lower is better.</QuartermasterCE_WeaponTipTime>
+	
+	<!-- Weapon tooltip -->
+	<QuartermasterCE_Score>Score: {0}  (DPS x (1 + 0.75 x penetration share))</QuartermasterCE_Score>
+	<!-- {0} = sharp and blunt, as in 18.5 / 6.2 -->
+	<QuartermasterCE_ArmorPenetration>Armor penetration: {0}  (mm RHA / MPa)</QuartermasterCE_ArmorPenetration>
+	<!-- {0} to {3} = close, short, medium and long range -->
+	<QuartermasterCE_HitChances>Hit chance C/S/M/L: {0} / {1} / {2} / {3}</QuartermasterCE_HitChances>
+	
+</LanguageData>
