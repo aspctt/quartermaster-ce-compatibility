@@ -1,0 +1,22 @@
+"RimWorld" is a trademark of Ludeon Studios. This project is an independent,
+fan-made modification and is in no way associated with, endorsed by, or
+sponsored by Ludeon Studios.
+
+Quartermaster-CE Compatibility Patch depends on Harmony (© Andreas Pardeike),
+Quartermaster (by SLIM) and Combat Extended (by the Combat Extended team), which
+are distributed under their own licenses and are not included in this project.
+
+The frozen build for RimWorld 1.6, Mod/1.6/Assemblies/QuartermasterCECompat.dll,
+contains versions of several of Quartermaster's methods adapted to Combat Extended,
+among them its set builders, material choice and scoring. Those parts remain the
+work of SLIM and are not covered by this project's license.
+The source code in this repository and the build for RimWorld 1.7 contain none of
+Quartermaster's code.
+
+The preview image is based on Quartermaster's, which is the work of SLIM, and is not
+covered by this project's license either.
+
+Other trademarks and registered trademarks are the property of their respective
+holders.
+
+© 2026 aspctt

@@ -1,0 +1,48 @@
+# The log names the versions of the game and Combat Extended, the Quartermaster build and the
+# patches that did not apply, so the form only asks for what it leaves out.
+
+name: Bug report
+description: Crash, error, wrong number or another problem with the patch
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Only RimWorld 1.7 is supported. The build for 1.6 stays as it is.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw instead. For a wrong number, name the item and its material, and add a screenshot of its row in Quartermaster next to its info card.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Patch version
+      description: Shown as "Mod version" when the patch is selected in the mod list.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: combat-extended
+    attributes:
+      label: Combat Extended version
+      options:
+        - Steam Workshop
+        - Development snapshot from GitHub
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Mod list
+      description: The other mods you play with, or at least the ones that add or change weapons and armor. Say whether the problem stays with only Harmony, Quartermaster, Combat Extended and the patch.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: On Windows, attach `Player.log` from `%USERPROFILE%\AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Logs`, or paste a log link shared from HugsLib. The log starts over with each launch, so attach it before playing again.
+    validations:
+      required: true
