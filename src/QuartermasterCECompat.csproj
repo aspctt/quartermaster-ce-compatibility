@@ -60,12 +60,35 @@
 	</PropertyGroup>
 
 	<!--
+		Builds with no game installed, such as the GitHub build, reference the game and Harmony
+		through NuGet packages of the same versions, and Quartermaster and Combat Extended through
+		stand-ins in ci/ReferenceStubs:
+			dotnet build -p:UseReferencePackages=true
+		A build made this way only shows that the code compiles. It goes to bin/ so it can never
+		replace the DLL that ships, which always comes from a build against the real mods.
+	-->
+	<PropertyGroup>
+		<UseReferencePackages Condition="'$(UseReferencePackages)' == ''">false</UseReferencePackages>
+	</PropertyGroup>
+	<PropertyGroup Condition="'$(UseReferencePackages)' == 'true'">
+		<OutputPath>bin\ReferencePackages\</OutputPath>
+	</PropertyGroup>
+
+	<!-- Versions match RimWorld 1.7.5028 and the Harmony mod's 3.0.0-rc.11. -->
+	<ItemGroup Condition="'$(UseReferencePackages)' == 'true'">
+		<PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5028" PrivateAssets="all" />
+		<PackageReference Include="Lib.Harmony.Ref" Version="3.0.0-rc.11" PrivateAssets="all" />
+		<ProjectReference Include="..\ci\ReferenceStubs\CombatExtended\CombatExtended.csproj" Private="false" />
+		<ProjectReference Include="..\ci\ReferenceStubs\Quartermaster\Quartermaster.csproj" Private="false" />
+	</ItemGroup>
+
+	<!--
 		Assembly-CSharp is the game. UnityStubs is Waylith's own copy of the Unity API the
 		game and mods are written against (UnityEngine.Rect, Mathf, GUI and the rest), and
 		Waylith is the engine underneath, which the game's own types expose in places. Unity's
 		module DLLs are gone in 1.7.
 	-->
-	<ItemGroup>
+	<ItemGroup Condition="'$(UseReferencePackages)' != 'true'">
 		<Reference Include="Assembly-CSharp">
 			<HintPath>$(RimWorldDir)\Assembly-CSharp.dll</HintPath>
 			<Private>false</Private>

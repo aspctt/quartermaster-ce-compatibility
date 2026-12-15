@@ -76,6 +76,8 @@ Point the build at your installs with `-p:RimWorldDir=...` and `-p:WorkshopDir=.
 
 `dotnet run --project tests/PatchCheck` applies every patch to the installed Quartermaster without starting the game. Run it after a Quartermaster update, since it names the patches that no longer fit. It takes the same `-p:RimWorldDir` and `-p:WorkshopDir` options.
 
+GitHub builds the patch on every push with `-p:UseReferencePackages=true`, against NuGet packages of the game and Harmony and stand-ins for the two mods in `ci/ReferenceStubs`. That only shows the code compiles, so the DLL that ships always comes from a build against the real mods.
+
 ## Licensing
 
 * [MIT License](https://opensource.org/license/mit). See [LICENSE](./LICENSE).

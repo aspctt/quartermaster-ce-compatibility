@@ -1,0 +1,36 @@
+# Builds the patch on every push and pull request, so code that no longer compiles shows up
+# before it reaches a release.
+#
+# GitHub has no copy of RimWorld, Quartermaster or Combat Extended, so this build references
+# the game and Harmony through NuGet packages of the same versions, and the two mods through
+# stand-ins that only name what the patch uses (UseReferencePackages in
+# src/QuartermasterCECompat.csproj). It only shows that the code compiles. The DLL that ships
+# is built against the real mods and committed under Mod/1.7/Assemblies, and
+# tests/PatchCheck needs them installed to run.
+
+name: Build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    # Windows, where the patch is built, so this build matches the local one
+    runs-on: windows-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v7
+
+      # The SDK the patch is built with locally
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 11.0.x
+
+      - name: Build against the reference packages
+        run: dotnet build src/QuartermasterCECompat.csproj -c Release -p:UseReferencePackages=true
