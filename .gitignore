@@ -3,7 +3,7 @@
 ###############################################################################
 
 ## Release archives
-# The Mod folder, renamed to quartermaster-ce-compatibility, with LICENSE and NOTICE added. Regenerated on demand, so there
+# Built by zipping the Mod folder for a release. Regenerated on demand, so there
 # is no reason to carry them in history where they would bloat every clone.
 *.zip
 *.7z
@@ -21,6 +21,10 @@ msbuild*.log
 # Mod/1.7/Assemblies/ is where the .csproj OutputPath points, and Mod/1.6/Assemblies/
 # keeps the last 1.6 build for players still on 1.6. Reference DLLs are not copied in
 # (Private=false), so nothing else lands there.
+
+## Scratch output
+# Local scripts and what they produce, such as the release script in tests/output/scratch.
+tests/output/
 
 ## Debug symbols (Release builds have none and Debug builds embed them in the DLL)
 *.pdb
