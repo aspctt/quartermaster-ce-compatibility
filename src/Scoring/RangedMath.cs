@@ -270,7 +270,7 @@ public static class RangedMath
 		
 		// Work out how far the weapon wanders, in degrees
 		float sights = gun.Stat(CE_StatDefOf.SightsEfficiency);
-		float sway = (ReferenceShooter.STEADY_HANDLING - ReferenceShooter.WEAPON_HANDLING) * gun.Stat(CE_StatDefOf.SwayFactor);
+		float sway = (ReferenceShooter.STEADY_HANDLING - ReferenceShooter.WEAPON_HANDLING) * gun.SwayFactor();
 		if (AimModeOf(gun) == AimMode.AimedShot)
 		{
 			sway *= (1f - ReferenceShooter.AIMING_ACCURACY) / Mathf.Max(1f, sights);

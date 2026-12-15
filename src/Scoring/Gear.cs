@@ -4,6 +4,7 @@
 //// Dependencies
 
 using System.Linq;
+using CombatExtended;
 using RimWorld;
 using Verse;
 
@@ -45,6 +46,24 @@ public readonly struct Gear
 	public bool AttacksWith<T>() where T : Verb => typeof(T).IsAssignableFrom(PrimaryVerb?.verbClass);
 	
 	public float Stat(StatDef stat) => item != null ? item.GetStatValue(stat) : Def.GetStatValueAbstract(stat, material);
+	
+	/// <summary>
+	/// How much the weapon sways, with its bipod set up if it has one.
+	///
+	/// CE assumes a set-up bipod for a weapon that does not exist yet, but a real one counts
+	/// as folded whenever it is not set up this moment, which it never is in storage. The same
+	/// gun would rate lower in the colony's hands than as one still to be made.
+	/// </summary>
+	public float SwayFactor()
+	{
+		float sway = Stat(CE_StatDefOf.SwayFactor);
+		BipodComp? bipod = item?.TryGetComp<BipodComp>();
+		if (bipod == null || bipod.IsSetUpRn || !Controller.settings.BipodMechanics || bipod.Props.swayPenalty <= 0f)
+		{
+			return sway;
+		}
+		return sway / bipod.Props.swayPenalty * bipod.Props.swayMult;
+	}
 	
 	/// <summary>Damage of one hit with a part of a melee weapon, its material and quality included.</summary>
 	public float DamageOf(Tool tool)
