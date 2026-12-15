@@ -13,8 +13,8 @@ public class CompatSettings : ModSettings
 	//// Constants
 	
 	/// <summary>
-	/// Half of a baseline human's 20 bulk. The other half is left for a weapon, ammo and kit,
-	/// which share the same capacity.
+	/// Half of a baseline human's 20 bulk, which the weapon in their hands and their inventory
+	/// share. A rifle takes about another 10 in Combat Extended, which leaves little for ammo.
 	/// </summary>
 	public const float DEFAULT_WORN_BULK_BUDGET = 10f;
 	

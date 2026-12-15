@@ -5,7 +5,9 @@
 	<QuartermasterCE_LimitBulk>Limit the bulk of recommended sets</QuartermasterCE_LimitBulk>
 	<QuartermasterCE_LimitBulkTip>When on, a recommended set takes up no more of a pawn's bulk than the budget below. When off, Quartermaster fills every slot it can, which leaves no room for ammo and costs melee hit chance, dodging and work speed.\n\nPinned items always go in, and their bulk counts.</QuartermasterCE_LimitBulkTip>
 	<QuartermasterCE_BulkBudget>Bulk budget: {0}</QuartermasterCE_BulkBudget>
-	<QuartermasterCE_BulkBudgetTip>A human can carry 20 bulk, shared between what they wear and what is in their inventory. The default of 10 spends half of it on armor and leaves the rest for a weapon, ammo and other gear.\n\nWhat a piece lets its wearer carry is taken off its worn bulk, so power armor fits well within the default.</QuartermasterCE_BulkBudgetTip>
+	<QuartermasterCE_BulkBudgetTip>A human can carry 20 bulk, shared between what they wear, the weapon in their hands and what is in their inventory. The default of 10 is half of that. A rifle takes about another 10, so lower the budget if your shooters should carry plenty of ammo.
+
+What a piece lets its wearer carry is taken off its worn bulk, so power armor fits well within the default.</QuartermasterCE_BulkBudgetTip>
 	<QuartermasterCE_ReferenceSharp>Enemy sharp penetration and armor: {0} mm RHA</QuartermasterCE_ReferenceSharp>
 	<QuartermasterCE_ReferenceSharpTip>The enemy that gear is scored against. Sharp armor counts as the share of this it stops, and weapons as the share of it they get through. The default of 15 is about an armor-piercing rifle round or a charge rifle against recon armor. Lower it against bows and blades.</QuartermasterCE_ReferenceSharpTip>
 	<QuartermasterCE_ReferenceBlunt>Enemy blunt penetration and armor: {0} MPa</QuartermasterCE_ReferenceBlunt>

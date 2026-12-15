@@ -35,13 +35,15 @@ This patch makes Quartermaster score gear with Combat Extended's numbers and sho
 
 ## Settings
 
-The bulk budget is 10 by default, which is half of what a human can carry. You can change it or turn it off, and Quartermaster then fills every slot it can.
+The bulk budget is 10 by default, which is half of what a human can carry. A Combat Extended rifle takes about another 10, so lower the budget if your shooters should carry plenty of ammo. You can also turn it off, and Quartermaster then fills every slot it can.
 
 The other two sliders are the enemy that gear is scored against, by default 15 mm RHA and 34 MPa. Recon armor stops about that much, a charge rifle gets through as much sharp armor and an assault rifle hits with as much blunt force. Lower them if your raids still come with bows.
 
 ## What it leaves out
 
-* Recoil, which Combat Extended leaves out of its own hit chance readout as well.
+* Recoil, which Combat Extended leaves out of its own hit chance readout as well. It also keeps guns with long bursts, such as the minigun, from aiming faster on repeat bursts, so those are rated a little high.
+* Fragments, which do much of the damage of frag grenades and HE rounds, so those are rated low.
+* Heat weapons. Beams and fire are rated as if blunt armor stopped them, which in Combat Extended it does not.
 * The weak spots Combat Extended gives some armor, such as the neck of a flak vest.
 * Every ammo type but the first.
 * Crafting costs. Quartermaster reads them from the weapon rather than from the recipe, so for the grenades, javelins and disposable rocket launcher that Combat Extended has its own recipes for, it shows the wrong materials or none. Those without any always count as craftable.
