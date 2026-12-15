@@ -156,6 +156,10 @@ public abstract class Verb_ShootCEOneUse : Verb_ShootCE
 {
 }
 
+public abstract class Verb_MarkForArtillery : Verb_LaunchProjectileCE
+{
+}
+
 public class VerbPropertiesCE : VerbProperties
 {
 	public int ammoConsumedPerShotCount = 1;

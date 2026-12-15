@@ -36,6 +36,7 @@ public static class PatchList
 		typeof(Patch_ArmorEvaluator_ApplyScoreBands),
 		typeof(Patch_ArmorEvaluator_FillWeaponStats),
 		typeof(Patch_ArmorEvaluator_BuildWeaponThingRec),
+		typeof(Patch_ArmorEvaluator_GetAllWeaponRecommendations),
 	};
 	
 	/// <summary>The patches that change how it is shown. Each stands on its own.</summary>

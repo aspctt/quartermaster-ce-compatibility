@@ -12,7 +12,9 @@ namespace QuartermasterCECompat.Patches;
 
 /// <summary>
 /// Rates the weapons the colony already has by the real item. Its quality and attachments
-/// change the spread, sway and penetration.
+/// change the spread, sway and penetration. Artillery spotters are dropped here as they are
+/// from the craftable weapons, which both of Quartermaster's callers already allow for, since
+/// it returns nothing for things that are not weapons.
 /// </summary>
 [HarmonyPatch(typeof(ArmorEvaluator), "BuildWeaponThingRec")]
 public static class Patch_ArmorEvaluator_BuildWeaponThingRec
@@ -20,11 +22,18 @@ public static class Patch_ArmorEvaluator_BuildWeaponThingRec
 	//// Event Wiring
 	
 	[HarmonyPostfix]
-	public static void OnBuilt(Thing thing, WeaponRecommendation? __result)
+	public static void OnBuilt(Thing thing, ref WeaponRecommendation? __result)
 	{
-		if (__result != null)
+		if (__result == null)
 		{
-			WeaponScores.Apply(__result, new Gear(thing));
+			return;
 		}
+		
+		if (WeaponKind.IsSpotter(thing.def))
+		{
+			__result = null;
+			return;
+		}
+		WeaponScores.Apply(__result, new Gear(thing));
 	}
 }

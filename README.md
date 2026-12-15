@@ -30,7 +30,7 @@ This patch makes Quartermaster score gear with Combat Extended's numbers and sho
 * **Recommended sets** stay within a bulk budget, so pawns have room left for a weapon and ammo. What a piece lets its wearer carry is taken off its bulk, otherwise no power armor would ever fit. Shields are only added if you pin them, since they rule out two-handed weapons.
 * **Guns** get the damage and penetration of the first ammo type they take. Their DPS includes reloading and the time to take aim, and their accuracy is the hit chance Combat Extended gives a shooter with a Shooting skill of 10 against a standing human.
 * **Melee weapons** get their real penetration, and their material counts. Under Combat Extended, Quartermaster sees the same damage for every material and picks the one that lasts longest.
-* **Grenades, javelins and rocket launchers** are listed under their own headings. Without the patch, every grenade is a launcher and the firefoam grenade does 999,999 damage.
+* **Grenades, javelins and rocket launchers** are listed under their own headings. Without the patch, every grenade is a launcher and the firefoam grenade does 999,999 damage. Binoculars, which only mark targets for artillery, are left out.
 * **Penetration** is shown as sharp / blunt in the weapon table, armor has its units in the headers, and the body diagram has a line for the bulk of the set.
 
 ## Settings

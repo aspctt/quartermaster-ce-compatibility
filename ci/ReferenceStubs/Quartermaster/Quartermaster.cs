@@ -3,6 +3,7 @@
 
 //// Dependencies
 
+using System.Collections.Generic;
 using RimWorld;
 using Verse;
 
@@ -31,6 +32,7 @@ public class ArmorRecommendation
 
 public class WeaponRecommendation
 {
+	public ThingDef WeaponDef;
 	public float Score;
 	public bool IsRanged;
 	public float Damage;
@@ -59,6 +61,7 @@ public static class ArmorEvaluator
 	public static void ApplyScoreBands(WeaponRecommendation rec) => throw null;
 	public static WeaponTypeCategory GetWeaponTypeCategory(ThingDef def) => throw null;
 	public static bool IsThrownWeapon(ThingDef def) => throw null;
+	public static List<WeaponRecommendation> GetAllWeaponRecommendations(Map map) => throw null;
 }
 
 public static class EnforcementManager

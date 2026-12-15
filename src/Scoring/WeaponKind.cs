@@ -49,4 +49,11 @@ public static class WeaponKind
 		}
 		return isOneUse || IsExplosive(weapon) ? WeaponTypeCategory.Launcher : WeaponTypeCategory.Ranged;
 	}
+	
+	/// <summary>
+	/// Whether a "weapon" only marks targets for artillery, like Combat Extended's binoculars.
+	/// It fires a dummy bullet without damage, so Quartermaster would list it as a gun that
+	/// always hits. A rule for anything without damage would drop smoke grenades as well.
+	/// </summary>
+	public static bool IsSpotter(ThingDef def) => new Gear(def, null).AttacksWith<Verb_MarkForArtillery>();
 }
